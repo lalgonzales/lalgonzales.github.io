@@ -18,6 +18,11 @@ repos:
 
 # Secret scanning: blocks a commit that stages a key, token or password.
 -   repo: https://github.com/gitleaks/gitleaks
-    rev: v8.30.0
+    rev: v8.30.1
     hooks:
     -   id: gitleaks
+
+# pre-commit.ci runs the hooks on each PR; Dependabot proposes the versions,
+# so its own autoupdate runs only quarterly.
+ci:
+  autoupdate_schedule: quarterly
