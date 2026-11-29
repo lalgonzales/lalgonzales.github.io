@@ -45,7 +45,7 @@ Elaboración y gestión ante el ICF, como técnico forestal colegiado (COLPROFOR
 - Mapas de ubicación y croquis, expediente técnico y seguimiento del trámite en la oficina regional del ICF.
 
 **Logros y Entregables:**  \par
-- Plan de salvamento aprobado por el ICF en noviembre de 2026 (resolución FM-PS-012-2026): 0.5615 ha y 12.91 m³, con el compromiso de plantar 480 árboles.
+- Plan de salvamento aprobado por el ICF en noviembre de 2026.
 
 **Herramientas y Tecnologías:**  
 `QGIS` · `QField` · `Python` · `Inventario Forestal` · `Normativa Forestal (ICF)`
