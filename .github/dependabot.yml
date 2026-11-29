@@ -1,0 +1,22 @@
+# Dependabot only proposes newer tags, so a lightweight-tag downgrade like
+# pre-commit.ci's autoupdate made (gitleaks v8.30.1 -> v8.30.0) can't happen.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "chore(ci)"
+  - package-ecosystem: "pre-commit"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      pre-commit-hooks:
+        patterns: ["*"]
+    commit-message:
+      prefix: "chore(pre-commit)"
