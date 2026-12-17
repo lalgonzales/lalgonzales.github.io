@@ -134,6 +134,7 @@ Forest engineer with more than ten years of work in forest monitoring, geospatia
 - Introduction to GIS Programming, University of Tennessee (01/2025)
 - Esri MOOCs: Spatial Data Science (10/2024), GIS for Climate Action (06/2024), Cartography (05/2024), Going Places with Spatial Analysis (03/2024); courses on raster data, ArcGIS Pro and Python scripting for geoprocessing (2023 – 2024)
 - QGIS Training, UN Maps Learning Hub (11/2026)
+- QGIS for Humanitarian Management: from the Tasking Manager to the Risk Map (workshop, 8 hours), Humanitarian OpenStreetMap Team and Asociación QGIS Perú (09/2026)
 - Regional Anticipatory Mapathon LATAM 2026, Humanitarian OpenStreetMap Team and UN Volunteers (09/2026), 500+ OpenStreetMap edits
 
 ### Selected training: natural resources and environment
