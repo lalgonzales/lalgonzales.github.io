@@ -44,4 +44,5 @@
 - **Diplomado en Gestión y Evaluación Ambiental** — UNITEC (Jul. 2014)
 
 ### Idiomas
+- **TOEFL iBT - 4.0/6 (80/120), Nivel B2** — ETS (Dic. 2026)
 - **[EF SET Certificate - Nivel B2 (Upper Intermediate)](documentos/certificados/EF_SET_Certificate.pdf)** — EF SET (Sep. 2025)
